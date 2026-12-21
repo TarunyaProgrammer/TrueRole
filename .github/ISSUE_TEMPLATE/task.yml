@@ -1,0 +1,28 @@
+name: Task
+description: A planned piece of work from docs/PLAN.md
+labels: ["task"]
+body:
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Owner
+      options: ["Dev 1: Collection & Ops", "Dev 2: Data & Intelligence", "Dev 3: Student Product"]
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes:
+      label: What to build
+      description: The outcome, not the steps.
+    validations: { required: true }
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Observable checks someone else can verify.
+      placeholder: "- [ ] ..."
+    validations: { required: true }
+  - type: textarea
+    id: deps
+    attributes:
+      label: Depends on / hands off to
+      description: Issues or other devs' interfaces this needs, and who consumes it.

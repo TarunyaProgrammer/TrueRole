@@ -1,0 +1,21 @@
+name: Contract change
+description: Change the shared schema, a model owned by someone else, or an API shape
+labels: ["contract"]
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Field/table/endpoint, before and after.
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+    validations: { required: true }
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who is affected
+      description: Which devs' code reads or writes this.
+    validations: { required: true }
