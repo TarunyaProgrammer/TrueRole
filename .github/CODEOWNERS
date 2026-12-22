@@ -1,22 +1,25 @@
 # Who must review changes to each area. GitHub requests their review automatically.
-# TODO: replace @itzshikharofficial12 on each line with that dev's GitHub handle.
+# TODO: replace @itzshikharofficial12 on the Dev 2 and Dev 3 lines with that dev's GitHub handle.
 #   Dev 1 = Collection & Ops | Dev 2 = Data & Intelligence | Dev 3 = Student Product
 # Later lines win over earlier ones.
 
 # Shared contracts: everyone
-*                                         @itzshikharofficial12
-/docs/                                    @itzshikharofficial12
-/backend/truerole/engine/schema.py        @itzshikharofficial12
+*                                         @itzshikharofficial12 @tarunyaprogrammer
+/docs/                                    @itzshikharofficial12 @tarunyaprogrammer
+/backend/truerole/engine/schema.py        @itzshikharofficial12 @tarunyaprogrammer
 
-# Dev 1: Collection & Ops
-/backend/truerole/engine/collectors/      @itzshikharofficial12
-/backend/truerole/engine/jobs/            @itzshikharofficial12
-/backend/truerole/api/ops/                @itzshikharofficial12
-/backend/truerole/models/sources.py       @itzshikharofficial12
-/backend/truerole/models/activity.py      @itzshikharofficial12
-/web/src/app/admin/dashboards/            @itzshikharofficial12
-/docker-compose.yml                       @itzshikharofficial12
-/.github/workflows/                       @itzshikharofficial12
+# Web app (Dev 3). Kept above the admin folders so their owners' lines win.
+/web/                                     @itzshikharofficial12
+
+# Dev 1: Collection & Ops (@tarunyaprogrammer)
+/backend/truerole/engine/collectors/      @tarunyaprogrammer
+/backend/truerole/engine/jobs/            @tarunyaprogrammer
+/backend/truerole/api/ops/                @tarunyaprogrammer
+/backend/truerole/models/sources.py       @tarunyaprogrammer
+/backend/truerole/models/activity.py      @tarunyaprogrammer
+/web/src/app/admin/dashboards/            @tarunyaprogrammer
+/docker-compose.yml                       @tarunyaprogrammer
+/.github/workflows/                       @tarunyaprogrammer
 
 # Dev 2: Data & Intelligence
 /backend/truerole/engine/pipeline/        @itzshikharofficial12
@@ -31,4 +34,3 @@
 /backend/truerole/engine/events_sources/  @itzshikharofficial12
 /backend/truerole/api/students/           @itzshikharofficial12
 /backend/truerole/models/students.py      @itzshikharofficial12
-/web/                                     @itzshikharofficial12
