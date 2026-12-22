@@ -33,7 +33,7 @@ It has three parts:
 
 Each developer **owns one area for all four weeks**: its folders, tables and API routes. Nobody edits another person's area. If you need a change there, open a `contract` issue or ask the owner. This is how three people build in parallel without clashing.
 
-### Dev 1: Collection & Ops ("getting data in and keeping the system healthy")
+### Dev 1 (@tarunyaprogrammer): Collection & Ops ("getting data in and keeping the system healthy")
 You own everything that **brings data in on a schedule** and everything that **watches the system**.
 - Greenhouse, Lever and Ashby connectors, plus the company list (which companies, which job board)
 - Source registry: type, trust level, schedule, active/paused, last run status
