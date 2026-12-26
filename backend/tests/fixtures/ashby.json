@@ -1,0 +1,4 @@
+{"apiVersion": "1", "jobs": [
+  {"id": "u1", "title": "ML Engineer", "isListed": true, "jobUrl": "https://jobs.ashbyhq.com/acme/u1"},
+  {"id": "u2", "title": "Unlisted role", "isListed": false, "jobUrl": "https://jobs.ashbyhq.com/acme/u2"}
+]}
