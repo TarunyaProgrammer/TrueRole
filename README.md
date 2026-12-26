@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/logo.jpg" alt="TrueRole logo: the letters T and R" width="160">
+</p>
+
 # TrueRole
 
 Verified tech **jobs, internships and hackathons** for Newton School of Technology students, in one place.
