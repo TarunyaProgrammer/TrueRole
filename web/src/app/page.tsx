@@ -1,11 +1,73 @@
-// Owner: Dev 3. Placeholder home page; replaced by the student app in Weeks 2–3.
+import Link from "next/link";
+
+import { Fox } from "@/components/Fox";
+
+const STEPS = [
+  ["Collected", "From Greenhouse, Lever, Ashby, hackathon sources and admin imports."],
+  ["Checked", "Apply link, deadline, eligibility and relevance."],
+  ["Merged", "The same role from two places shows up once."],
+  ["Held or published", "Doubtful listings wait for a person, with the reason."],
+  ["Expired", "Closed roles leave. A failed fetch closes nothing."],
+];
+
 export default function Home() {
   return (
-    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col justify-center gap-4 px-6 py-24">
-      <h1 className="text-4xl font-semibold tracking-tight">TrueRole</h1>
-      <p className="text-lg text-zinc-600">
-        Verified jobs, internships and hackathons for NST students, in one place.
-      </p>
-    </main>
+    <>
+      <header className="hero">
+        <nav className="container hero__nav" aria-label="Main">
+          <Link href="/" className="wordmark">
+            TrueRole
+          </Link>
+          <Link href="/explore">Explore</Link>
+          <Link href="/tracker">Tracker</Link>
+          <Link href="/status">Build status</Link>
+          <Link href="/login" className="btn btn--accent">
+            Sign in
+          </Link>
+        </nav>
+
+        <div className="hero__stage">
+          <h1 className="hero__title">
+            <span>True</span> <span>Role</span>
+          </h1>
+          <Fox
+            className="hero__fox"
+            alt="TrueRole's mascot, a toy fox in a space suit, waving"
+          />
+        </div>
+
+        <div className="container hero__foot">
+          <p>Jobs, internships and hackathons, checked before NST students see them.</p>
+          <Link href="/explore" className="btn btn--accent">
+            Browse listings
+          </Link>
+        </div>
+      </header>
+
+      <main>
+        <section className="container journey">
+          <h2>How a listing earns its place</h2>
+          <ol>
+            {STEPS.map(([name, detail]) => (
+              <li key={name}>
+                <h3>{name}</h3>
+                <p>{detail}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+        <section className="promise">
+          <div className="container">
+            <h2>Unknown stays unknown</h2>
+            <p>If a listing does not state pay or graduation year, we say so.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer className="container footer">
+        <p>TrueRole, for Newton School of Technology students.</p>
+        <Link href="/status">See what is built</Link>
+      </footer>
+    </>
   );
 }
