@@ -5,6 +5,15 @@ For any AI coding agent working in this repo. The docs are the source of truth; 
 Read first: [docs/PLAN.md](docs/PLAN.md) · [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
 [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md). For anything under `web/`, also [web/AGENTS.md](web/AGENTS.md).
 
+## Shared context (required)
+
+[team-context/](team-context/README.md) is the shared memory of this project: what was done, what was decided
+(including what we chose not to do) and what went wrong.
+
+- **Before starting:** read `team-context/status/`, `DECISIONS.md`, `MISTAKES.md` and recent `log/` entries.
+- **Before committing:** add a `log/` entry, update your own status file, and record any new decision or
+  mistake. Follow [team-context/README.md](team-context/README.md).
+
 ## Product rules (never break these)
 
 1. Only allowed sources: public APIs, permitted feeds, admin imports. No scraping LinkedIn, or Unstop without written permission.
