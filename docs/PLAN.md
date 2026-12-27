@@ -59,7 +59,7 @@ You own the **shared data format** and everything that **decides** something abo
 
 **Folders:** `backend/truerole/engine/pipeline/`, `engine/schema.py`, `api/catalogue/`, `api/recs/`, `models/catalogue.py`, `db.py`, `migrations/` (reviewer), `web/src/app/admin/review/`
 
-### Dev 3: Student Product ("everything the student touches")
+### Dev 3 (@swas78): Student Product ("everything the student touches")
 You own the **student experience** end to end: the web app and the student APIs behind it. You also bring in **hackathons**.
 - Hackathon and competition sources, plus admin CSV/JSON import (implementing Dev 1's `Collector` interface)
 - Web app setup, design basics, college login
