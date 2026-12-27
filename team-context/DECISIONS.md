@@ -23,3 +23,8 @@ Add new rows at the bottom. To reverse a decision, add a new row that says so.
 | 26 Dec | Catalogue | `GET /opportunities` returns `{items, total}` and takes `offset` and `limit` (proposal for Dev 2) | Page numbers need the total |
 | 26 Dec | Web | App screens share one sidebar, one panel style and `app.css`; the landing and sign-in pages keep their own look | The screens did not feel like one product |
 | 26 Dec | Ops | `/ops/sources` and `/ops/dashboards/collection` are read-only and answer on local machines only | No admin sign-in yet |
+| 27 Dec | All | Each owner writes migrations for their own models, and Dev 2 reviews them | `CONTRIBUTING.md` and `migrations/env.py` disagreed |
+| 27 Dec | Students | Emails are stored in lowercase, enforced by the database | One person must not get two accounts |
+| 27 Dec | Sign-in | Google sign-in, for the college email domain only, through new `/auth` routes | Students already have college accounts |
+| 27 Dec | Sign-in | Admins are marked by an `is_admin` column, changed only by hand in the database | No route can make someone an admin |
+| 27 Dec | Sign-in | An email that returns with a different Google account is refused, not linked | The college may reuse an address |
