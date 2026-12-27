@@ -12,7 +12,7 @@ Three developers, three areas. **You only change files in your own area.** CODEO
 |---|---|---|
 | Collection & Ops | **Dev 1** (@tarunyaprogrammer) | `backend/truerole/engine/collectors/` · `engine/jobs/` · `api/ops/` · `models/sources.py` · `models/activity.py` · `web/src/app/admin/dashboards/` · `docker-compose.yml` · `.github/workflows/` |
 | Data & Intelligence | **Dev 2** | `backend/truerole/engine/pipeline/` · `api/catalogue/` · `api/recs/` · `models/catalogue.py` · `db.py` · `web/src/app/admin/review/` |
-| Student Product | **Dev 3** | `backend/truerole/engine/events_sources/` · `api/students/` · `models/students.py` · `web/` (everything outside `web/src/app/admin/`) |
+| Student Product | **Dev 3** (@swas78) | `backend/truerole/engine/events_sources/` · `api/students/` · `models/students.py` · `web/` (everything outside `web/src/app/admin/`) |
 | **Shared contracts** | **All three** | `backend/truerole/engine/schema.py` · `backend/migrations/` · `docs/` · `main.py` (router list only) |
 
 **Need something in someone else's area?** Don't edit it. Do this instead:
