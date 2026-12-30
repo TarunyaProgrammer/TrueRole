@@ -14,7 +14,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${display.variable} ${body.variable} ${mono.variable}`}>
-      <body>{children}</body>
+      {/* Browser extensions add attributes to <body> before React loads. Covers this tag only. */}
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }
