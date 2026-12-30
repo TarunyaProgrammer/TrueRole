@@ -1,4 +1,4 @@
-.PHONY: setup db api web test lint migrate
+.PHONY: setup db dev api web test lint migrate
 
 setup:          ## Install backend and web dependencies
 	cd backend && python3 -m venv .venv && .venv/bin/pip install -e ".[dev]"
@@ -9,6 +9,9 @@ db:             ## Start Postgres
 
 migrate:        ## Apply database migrations
 	cd backend && .venv/bin/alembic upgrade head
+
+dev:            ## Run the API and the web app together (Ctrl+C stops both)
+	$(MAKE) -j2 api web
 
 api:            ## Run the API on :8000
 	cd backend && .venv/bin/uvicorn truerole.main:app --reload

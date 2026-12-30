@@ -1,19 +1,20 @@
 # Dev 1: Collection & Ops
 
-Last updated: 26 Dec
+Last updated: 30 Dec
 
 ## Done
 
-- Local preview of collected listings in the web app (`feat/listing-preview`)
-- Greenhouse, Lever and Ashby collectors (PR #3, open)
-- Company list (37 boards) and `python -m truerole.engine.jobs` (PR #3, open)
+- `make dev` starts the API and web app together (`fix/web-dev-errors`)
+- India filter (PR #4, merged)
+- Local preview of collected listings and the app redesign (PR #5, merged)
+- Greenhouse, Lever and Ashby collectors (PR #3, merged)
+- Company list (37 boards) and `python -m truerole.engine.jobs` (PR #3, merged)
 - First version of the web app and the agent guide (PR #2, merged)
 
 ## Next, in order
 
 This order replaces the one in section 6 of `docs/DEV1_IMPLEMENTATION_PLAN.md`.
 
-0. India filter: built on `feat/jobs-india-filter`, committed, PR to be raised
 1. Message Dev 2 and Dev 3 about the open questions below
 2. Database tables for companies and runs (needs the migration question answered)
 3. Expiry rules and link checker
